@@ -1,6 +1,6 @@
 # Pikmin Archipelago (In development)
 
-The Pikmin Archipelago Randomizer currently implements all ship parts as both locations and items, with areas unlocking at 1/5/12/29 parts in the vanilla order.
+The Pikmin Archipelago Randomizer currently implements all ship parts as both locations and items, with areas unlocking at 1/5/12/29 parts in the vanilla order. The goal is to collect all 30 ship parts.
 
 The latest apworld will always be available [here](https://github.com/Poke714/Archipelago/releases).
 
@@ -21,7 +21,7 @@ This creates a template within the `Players/Templates` directory.
 
 ## Connecting
 
-1. Open Dolphin and use it to open your unmodified Pikmin ISO.
+1. Open Dolphin and use it to open your unmodified Pikmin ISO. (Make sure `Config > Advanced > Memory Override` is disabled.)
 2. Start `ArchipelagoLauncher.exe` (without `.exe` on Linux) and choose `Pikmin Client`, which will open the text client.
     * Once you've opened the ISO in Dolphin, the client should say "Dolphin Status: Connected", followed by the game
     version (GPIP01 for the European version, GPIE01 for the North American version).
